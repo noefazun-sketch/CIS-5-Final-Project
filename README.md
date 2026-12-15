@@ -51,29 +51,113 @@ In Visual Studio on Windows, open the `.cpp` file and use **Local Windows Debugg
 
 ## README Write-Up
 
-In this README, add a short explanation written in your own words. State what your program does, which course topics it uses, and paste a sample run from a session you actually completed.
+My final project is a Mini Bank System that allows users to display bank accounts, deposit money, and withdraw money. I used a struct and an array to store the account holders' names and balances. I used functions to display accounts, handle transactions, and save account information. I also used a pointer and a reference to access and update the original account balance. The program uses if and else statements to check for invalid amounts, insufficient funds, and invalid selections. I used a for loop to display the accounts and a do-while loop to repeat the main menu. The iostream library handles input and output, the string library stores names, and the iomanip library uses setw and setprecision to organize the table and format money. Lastly, I used the fstream library to save the final account balances into a text file when the user exits the program.
 
-The sample session below is only an illustration of format. Your program will differ.
+PS C:\Users\rinco\new ci5\CIS-5-Final-Project> g++ -std=c++17 -Wall -Wextra -o final main.cpp
+PS C:\Users\rinco\new ci5\CIS-5-Final-Project> ./final
 
-```
-Name: Ada Lee
-Score: 91.5
-Name: Ben
-Score: 78
-Name: Cy
-Score: 64.25
+===== MINI BANK SYSTEM =====
+1. Display all accounts
+2. Deposit money
+3. Withdraw money
+4. Exit
+Enter your choice: 1
 
-Name      Score
-Ada Lee    91.5
-Ben        78.0
-Cy         64.2
-Wrote report.txt
-```
+===== BANK ACCOUNTS =====
+ID      Name    Balance
+1       Noe     $500.25
+2       Sam     $250.50
 
-Example write-up:
+===== MINI BANK SYSTEM =====
+1. Display all accounts
+2. Deposit money
+3. Withdraw money
+4. Exit
+Enter your choice: 2
 
-```
-This program reads three names and scores, prints a table that lines up, and writes the same table to a file. setw and left/right set the columns. A struct holds each row. A pointer is used to update a count. I used getline so a name can have a space.
+===== BANK ACCOUNTS =====
+ID      Name    Balance
+1       Noe     $500.25
+2       Sam     $250.50
+Enter account ID: 1
+Enter amount: $100
+Deposit successful!
+New balance: $600.25
+
+===== MINI BANK SYSTEM =====
+1. Display all accounts
+2. Deposit money
+3. Withdraw money
+4. Exit
+Enter your choice: 3
+
+===== BANK ACCOUNTS =====
+ID      Name    Balance
+1       Noe     $600.25
+2       Sam     $250.50
+Enter account ID: 1
+Enter amount: $50
+Withdrawal successful!
+New balance: $550.25
+
+===== MINI BANK SYSTEM =====
+1. Display all accounts
+2. Deposit money
+3. Withdraw money
+4. Exit
+Enter your choice: 1
+
+===== BANK ACCOUNTS =====
+ID      Name    Balance
+1       Noe     $550.25
+2       Sam     $250.50
+
+===== MINI BANK SYSTEM =====
+1. Display all accounts
+2. Deposit money
+3. Withdraw money
+4. Exit
+Enter your choice: 3
+
+===== BANK ACCOUNTS =====
+ID      Name    Balance
+1       Noe     $550.25
+2       Sam     $250.50
+Enter account ID: 1
+Enter amount: $700
+Insufficient funds.
+
+===== MINI BANK SYSTEM =====
+1. Display all accounts
+2. Deposit money
+3. Withdraw money
+4. Exit
+Enter your choice: 2
+
+===== BANK ACCOUNTS =====
+ID      Name    Balance
+1       Noe     $550.25
+2       Sam     $250.50
+Enter account ID: 700
+Invalid account ID.
+
+===== MINI BANK SYSTEM =====
+1. Display all accounts
+2. Deposit money
+3. Withdraw money
+4. Exit
+Enter your choice: 9
+Invalid choice. Try again.
+
+===== MINI BANK SYSTEM =====
+1. Display all accounts
+2. Deposit money
+3. Withdraw money
+4. Exit
+Enter your choice: 4
+Account information saved.
+Thank you for using Mini Bank!
+PS C:\Users\rinco\new ci5\CIS-5-Final-Project> 
 ```
 
 ## Demo Video
